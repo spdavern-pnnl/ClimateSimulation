@@ -5,12 +5,12 @@
         "location": "Emma's office (MSL7)"
     },
     "130.20.213.253": {
-        "name": "BB8",
+        "name": "R2D2",
         "description": "Production 1",
-        "location": "MSL5 Analytical Lab"
+        "location": "MSL5 Analytical Lab 114"
     },
     "130.20.214.185": {
-        "name": "R2D2",
+        "name": "BB8",
         "description": "Production 2",
         "location": "MSL1 Wet Lab"
     },
